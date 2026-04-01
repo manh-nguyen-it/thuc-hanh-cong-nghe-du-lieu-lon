@@ -1,0 +1,8 @@
+PRICES,{(PRICES,negative,giá,46),(PRICES,negative,không,45),(PRICES,negative,tôi,36),(PRICES,negative,với,28),(PRICES,negative,phòng,26)}
+COMFORT,{(COMFORT,negative,không,196),(COMFORT,negative,phòng,180),(COMFORT,negative,tôi,163),(COMFORT,negative,có,127),(COMFORT,negative,ở,97)}
+GENERAL,{(GENERAL,negative,không,361),(GENERAL,negative,phòng,302),(GENERAL,negative,tôi,262),(GENERAL,negative,khách,229),(GENERAL,negative,có,220)}
+QUALITY,{(QUALITY,negative,không,273),(QUALITY,negative,phòng,196),(QUALITY,negative,thì,184),(QUALITY,negative,tôi,160),(QUALITY,negative,có,142)}
+CLEANLINESS,{(CLEANLINESS,negative,không,169),(CLEANLINESS,negative,phòng,154),(CLEANLINESS,negative,có,132),(CLEANLINESS,negative,và,95),(CLEANLINESS,negative,được,94)}
+MISCELLANEOUS,{(MISCELLANEOUS,negative,không,181),(MISCELLANEOUS,negative,có,165),(MISCELLANEOUS,negative,phòng,112),(MISCELLANEOUS,negative,khách,96),(MISCELLANEOUS,negative,tôi,91)}
+STYLE&OPTIONS,{(STYLE&OPTIONS,negative,sáng,119),(STYLE&OPTIONS,negative,không,88),(STYLE&OPTIONS,negative,ăn,87),(STYLE&OPTIONS,negative,món,76),(STYLE&OPTIONS,negative,ít,61)}
+DESIGN&FEATURES,{(DESIGN&FEATURES,negative,phòng,192),(DESIGN&FEATURES,negative,không,157),(DESIGN&FEATURES,negative,có,103),(DESIGN&FEATURES,negative,tôi,96),(DESIGN&FEATURES,negative,hơi,91)}
